@@ -2,8 +2,6 @@
 
 [English](README.md) | [🤗 模型权重](https://huggingface.co/AndyLiuys/Ki-OCR)
 
-**[Powered by SoMark OXR](https://github.com/SoMarkAI/OXR)**
-
 Ki-OCR 是基于 [OXR-1.0](https://huggingface.co/SoMarkAI/OXR-1.0) 蒸馏得到的公式增强型文档解析模型，旨在提升公式识别能力，同时保持整体文档解析性能。
 
 **训练数据。** 训练数据来源于公开数据集 [IBEM-v1-cropped](https://huggingface.co/datasets/deepcopy/IBEM-v1-cropped)，该数据集源自 [IBEM](https://doi.org/10.5281/zenodo.7963703)，包含从科学文献中裁剪的数学公式图像及对应的 LaTeX 标注。我们选取其中的独立公式（`isolated`）图像用于训练。
@@ -21,7 +19,7 @@ Ki-OCR 是基于 [OXR-1.0](https://huggingface.co/SoMarkAI/OXR-1.0) 蒸馏得到
 | TeleOCR | Specialized VLMs | 1.2B | 96.91 | 0.0267 | 96.5895 | 96.8183 | 98.1806 | 0.1184 |
 | OvisOCR3 | Specialized VLMs | 0.8B | 96.6861 | 0.025846 | 97.6571 | 94.9858 | 97.3552 | 0.113291 |
 
-*结果来源：对比模型为 [OmniDocBench 官方 GitHub 仓库](https://github.com/opendatalab/OmniDocBench#end-to-end-evaluation) 中 v1.6_full 榜单按 Overall 排名的前五名；Ki-OCR 结果取自我们的本地评测。*
+*结果来源：对比模型为 [OmniDocBench 官方 GitHub 仓库](https://github.com/opendatalab/OmniDocBench#end-to-end-evaluation) 中 v1.6_full 榜单按 Overall 排名的前五名（截至 2026 年 12 月 2 日）；Ki-OCR 结果取自我们的本地评测。*
 
 ## 在 OmniDocBench 上复现
 

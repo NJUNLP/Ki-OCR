@@ -2,8 +2,6 @@
 
 [中文](README_CN.md) | [🤗 Model weights](https://huggingface.co/AndyLiuys/Ki-OCR)
 
-**[Powered by SoMark OXR](https://github.com/SoMarkAI/OXR)**
-
 Ki-OCR is a formula-enhanced document parsing model distilled from [OXR-1.0](https://huggingface.co/SoMarkAI/OXR-1.0). It aims to improve formula recognition ability while preserving overall document parsing quality.
 
 **Training data.** Our training data is sourced from the public dataset [IBEM-v1-cropped](https://huggingface.co/datasets/deepcopy/IBEM-v1-cropped), a cropped version of [IBEM](https://doi.org/10.5281/zenodo.7963703) containing mathematical formula images from scientific documents and their corresponding LaTeX annotations. We use displayed (`isolated`) formula images for training.
@@ -21,7 +19,7 @@ Ki-OCR is a formula-enhanced document parsing model distilled from [OXR-1.0](htt
 | TeleOCR | Specialized VLMs | 1.2B | 96.91 | 0.0267 | 96.5895 | 96.8183 | 98.1806 | 0.1184 |
 | OvisOCR3 | Specialized VLMs | 0.8B | 96.6861 | 0.025846 | 97.6571 | 94.9858 | 97.3552 | 0.113291 |
 
-*Source: The comparison models are the top five by Overall score on the v1.6_full leaderboard in the [official OmniDocBench GitHub repository](https://github.com/opendatalab/OmniDocBench#end-to-end-evaluation). Ki-OCR results are from our local evaluation.*
+*Source: The comparison models are the top five by Overall score on the v1.6_full leaderboard in the [official OmniDocBench GitHub repository](https://github.com/opendatalab/OmniDocBench#end-to-end-evaluation) as of December 2, 2026. Ki-OCR results are from our local evaluation.*
 
 ## Reproduce on OmniDocBench
 
